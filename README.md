@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Amiya Krishna Bera 👋
 
-<!--
-**amiyakrishnabera/amiyakrishnabera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data & Intelligence Strategist
+I bridge business acumen with advanced technical frameworks, architecting autonomous AI workflows, enterprise spatial analytics, and high-performance data-driven web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Core Capabilities & Tech Stack
+
+*   **Data & Analytics:** Google Cloud Platform (GCP), BigQuery, SQL, Spatial & Geographic Analytics (GIS mapping)
+*   **AI & Automation:** Agentic Workflows (CrewAI, LangGraph), LLM APIs (Gemini, Claude), System Prompt Engineering
+*   **Development:** Python, JavaScript, Web Application Architecture
+
+---
+
+## 🚀 Current Initiatives
+
+*   **Enterprise Intelligence:** Automating large-scale market research pipelines, transforming raw public data into interactive geospatial insights.
+*   **AI Integration:** Building custom agentic orchestration layers to handle complex B2B information retrieval and multi-agent workflows.
