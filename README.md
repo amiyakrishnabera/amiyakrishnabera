@@ -1,49 +1,23 @@
 # Amiya Krishna Bera
 
-I’m a full-stack developer and the founder of
-[Kordal Systems](https://github.com/Kordal-Systems)
-in Kolkata, India. I build web applications and AI tools
-for people who need to check the numbers and documents
-they work with.
+I’m a full-stack developer and founder of [Kordal Systems](https://github.com/Kordal-Systems), a software design and engineering company based in Kolkata, India. My work focuses on web applications, document processing and applied AI.
 
-I spent more than 13 years in B2B sales and market
-development across India, Southeast Asia and Africa.
-That experience still shapes the questions I ask
-when I build software.
+Before founding Kordal, I spent more than 13 years in B2B sales and market development across India, Southeast Asia and Africa. That experience shapes the questions I ask when designing software.
 
-## Did the supplier actually raise the price?
+## Did the buyer actually pay more?
 
-In the [Rateslip demo](https://rateslip.in/), the price
-of a wall panel goes up by ₹41.20 per square metre.
-Freight falls by exactly the same amount per square
-metre. Switch between the two purchase orders and
-the landed cost stays at **₹1,297.25 per m² before GST**.
+In the [Rateslip demo](https://rateslip.in/), the price of a wall panel rises by ₹41.20 per square metre. Freight falls by the same amount per square metre. Switch between the two purchase orders and the landed cost stays at **₹1,297.25 per m² before GST**.
 
-I built Rateslip so a buyer can trace that calculation
-back to the document and see when a missing cost
-makes a comparison unreliable.
+My work on Rateslip at Kordal focuses on making those calculations traceable to the original document and showing buyers when a missing cost makes a comparison unreliable.
 
 ## What survives a PDF export?
 
-An early version of
-[Zero-Trust PDF Studio](https://redactpdffree.com/)
-removed a page from view while leaving its contents
-in the file. We changed how the export works.
+An early version of [Zero-Trust PDF Studio](https://redactpdffree.com/) removed a page from view while leaving its contents in the file. We changed how the export works and [documented the fix and how to check a redacted PDF](https://redactpdffree.com/how-to-properly-redact-a-pdf).
 
-[Here’s what went wrong and how to check a redacted PDF](https://redactpdffree.com/how-to-properly-redact-a-pdf).
-
-I also built
-[Print Labels From Excel](https://printlabelsfromexcel.com/).
-Try the sample list to see how spreadsheet rows become
-a printable sheet of labels entirely in your browser.
+I now pay as much attention to the exported file as the preview. In [Print Labels From Excel](https://printlabelsfromexcel.com/), for example, the test is whether the printed sheet lines up with the labels.
 
 ## Engineering
 
-I work with TypeScript, React, Next.js, Astro,
-PostgreSQL and Cloudflare Workers. I use Vitest for
-calculation rules and Playwright to check what
-happens in the browser.
+I work with TypeScript, React, Next.js, Astro, PostgreSQL and Cloudflare Workers. I use Vitest for calculation rules and Playwright to check browser workflows.
 
-[Selected work](https://kordalsystems.com/work) ·
-[LinkedIn](https://www.linkedin.com/in/amiya-bera/) ·
-[Email me](mailto:amiya.b@kordalsystems.com)
+[Selected work](https://kordalsystems.com/work) · [LinkedIn](https://www.linkedin.com/in/amiya-bera/) · [Email me](mailto:amiya.b@kordalsystems.com)
